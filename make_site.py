@@ -13,7 +13,7 @@ EMAIL = "dave@soberelf.com"
 PHONE = "715-622-0011"
 PHONE_TEL = "+17156220011"
 
-NAV = [("/day/", "Clean For Today"), ("/booklet/", "Free PDF"), ("/counselors/", "For Counselors"),
+NAV = [("/day/", "Clean For Today"), ("/booklet/", "Free PDF"), ("/counselors/", "For Treatment Centers"),
        ("/studio/", "Studio"), ("/about/", "About")]
 
 
@@ -100,7 +100,7 @@ HOME = """<section class="hero"><div class="wrap">
 <section><div class="wrap">
 <p class="label">Counselors, nurses and staff</p>
 <p class="lead">Read it before your patients do, and tell us what to change. If the answer is no, or not yet, I still want your notes.</p>
-<div class="btns"><a class="btn alt" href="/counselors/">For Counselors</a></div>
+<div class="btns"><a class="btn alt" href="/counselors/">For Treatment Centers</a></div>
 </div></section>
 
 <section><div class="wrap">
@@ -114,18 +114,25 @@ HOME = """<section class="hero"><div class="wrap">
 """
 
 COUNSELORS = f"""<section class="hero"><div class="wrap">
-<p class="label">For counselors</p>
-<h1>If the answer is no, or not yet, I still want your notes.</h1>
-<p class="lead">Clean For Today is 28 one-page reflections for your patients' first weeks. I'm asking counselors to read it before anyone else does.</p>
-<p class="lead"><strong>The Before You Walk Out page, which covers overdose risk for anyone who leaves early, is physician reviewed.</strong></p>
-<div class="btns"><a class="btn main" href="#request">Request a proof</a></div>
+<p class="label">For treatment centers</p>
+<h1>Help them stay. Keep them alive if they don't.</h1>
+<p class="lead">Clean For Today is a peer support booklet for your patients' first 28 days: one short reflection a day, written and read by people who have been through treatment. Our mission is to keep patients from leaving before they finish the program, and to keep them alive if they do.</p>
+<p class="lead"><strong>The Before You Walk Out section is physician reviewed.</strong></p>
+<div class="btns"><a class="btn main" href="#request">Request a proof</a><a class="btn alt" href="/counselors/CFT_Program_Director_OnePager.pdf" download>Download the one-pager</a></div>
 </div></section>
 
-<section><div class="wrap two">
-<div><p class="label">What I'm asking</p>
-<ul class="plain"><li>Read the proof and mark it up.</li><li>Tell us honestly if it's worth trying with a few patients.</li><li>Point us to whoever would approve a small pilot.</li></ul></div>
-<div><p class="label">What I'm not asking for</p>
-<ul class="plain"><li>Money for a pilot.</li><li>An endorsement of me, the booklet, or any fellowship.</li><li>Patient names, stories, photos, or any information about who is in treatment.</li><li>Permission to use the center's name, unless the center gives it in writing.</li></ul></div>
+<section><div class="wrap">
+<p class="label">What it is</p>
+<div class="grid">
+<div class="card"><div class="body"><h3>Peer support on paper</h3><p>28 one-page reflections, about two minutes each. No phone or screen needed. Written by someone who has been through inpatient treatment six times, and walked out of three.</p></div></div>
+<div class="card"><div class="body"><h3>Before You Walk Out</h3><p>For the patient with the bag half packed. Physician reviewed. It covers lower tolerance, fentanyl, naloxone, Never Use Alone, and your readmission number.</p></div></div>
+<div class="card"><div class="body"><h3>Heard, not just read</h3><p>Every day has a QR code that opens a recording of that day, read aloud by someone who has been in treatment for addiction. Ten readers so far. Their names stay private.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="label">Privacy</p>
+<ul class="plain"><li>No tracking. No analytics, no cookies, no sign-up.</li><li>The QR codes open a plain page on soberelf.com, and the audio plays from that page.</li><li>We never collect anything about who is in treatment.</li></ul>
 </div></section>
 
 <section><div class="wrap">
@@ -142,7 +149,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <p class="label">How it works on the unit</p>
 <p>One page a day, about two minutes to read, no phone needed. The days can stand alone, so a reader can start anywhere, skip ahead, or take the rest home.</p>
 <p class="label" style="margin-top:28px">Where it stands</p>
-<p>The Before You Walk Out page is physician reviewed. The rest of the booklet comes to you first, because you know the unit.</p>
+<p>The Before You Walk Out section is physician reviewed. The rest of the booklet comes to your counselors first, because they know the unit.</p>
 <p class="quote">"I'll make every change you ask for. If you'd cut a page, it's cut."</p>
 </div></section>
 
@@ -150,11 +157,11 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <p class="label">How a pilot works</p>
 <p class="lead">"Nothing happens without your OK, and you can stop it at any step."</p>
 <ol class="steps">
-<li>"You review the proof, on whatever timeline works for you."</li>
-<li>"I make your changes and bring back a clean copy."</li>
-<li>"The center gives written permission, from whoever needs to approve it. A short letter is enough, and it protects you."</li>
+<li>"Your counselors review the proof, on whatever timeline works for them."</li>
+<li>"I make the changes and bring back a clean copy."</li>
+<li>"The center gives written permission, from whoever needs to approve it. A short letter is enough, and it protects everyone."</li>
 <li>"I send a print-ready file with your readmission number on the walk-out page. Your center prints as many copies as it wants."</li>
-<li>"You hand them out to whoever you think it would help."</li>
+<li>"Staff hand them out to whoever they think it would help."</li>
 <li>"Feedback stays anonymous. A short card goes in each booklet, and patients hand it to their counselor. There are no fields for names, dates or initials."</li>
 <li>"We talk afterward and decide together whether to keep going, change it, or stop."</li>
 </ol>
@@ -166,12 +173,19 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <div class="btns"><a class="btn alt" href="/counselors/CFT_Program_Director_OnePager.pdf" download>Download the one-pager</a></div>
 </div></section>
 
+<section><div class="wrap two">
+<div><p class="label">What I'm asking</p>
+<ul class="plain"><li>Read the proof and mark it up.</li><li>Tell us honestly if it's worth trying with a few patients.</li><li>Point us to whoever would approve a small pilot.</li></ul></div>
+<div><p class="label">What I'm not asking for</p>
+<ul class="plain"><li>Money for a pilot.</li><li>An endorsement of me, the booklet, or any fellowship.</li><li>Patient names, stories, photos, or any information about who is in treatment.</li><li>Permission to use the center's name, unless the center gives it in writing.</li></ul></div>
+</div></section>
+
 <section id="request"><div class="wrap">
 <p class="label">Request a proof</p>
-<h2>Tell me what would help</h2>
+<h2>If the answer is no, or not yet, I still want your notes.</h2>
 <form class="box" action="mailto:{EMAIL}?subject=Clean%20For%20Today%20request" method="post" enctype="text/plain">
 <label>Name<input name="Name" autocomplete="name" required></label>
-<label>Role<input name="Role" placeholder="AODA counselor"></label>
+<label>Role<input name="Role" placeholder="AODA counselor, program director"></label>
 <label>Email or phone<input name="Contact" required></label>
 <label>What would help?<select name="Request"><option>Send me a proof</option><option>Talk about a pilot</option><option>Just the free PDF</option></select></label>
 <p class="note">Please don't include anything about patients.</p>
@@ -191,7 +205,7 @@ BOOKLET = """<section class="hero"><div class="wrap">
 
 <section><div class="wrap">
 <p class="label">Running a facility?</p>
-<p>For printed packs, or a version with your readmission number on the back, see <a href="/counselors/">For Counselors</a>.</p>
+<p>For printed packs, or a version with your readmission number on the back, see <a href="/counselors/">For Treatment Centers</a>.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -284,7 +298,7 @@ ABOUT = """<section class="hero"><div class="wrap two" style="align-items:center
 <section><div class="wrap">
 <p class="label">What we don't do</p>
 <ul class="plain"><li>We don't speak for, or claim affiliation with, any twelve-step fellowship.</li><li>We don't give medical advice or replace a patient's care team.</li><li>We don't collect information on anyone in treatment.</li><li>We don't use a facility's name without its written permission.</li></ul>
-<div class="btns"><a class="btn main" href="/counselors/">For Counselors</a></div>
+<div class="btns"><a class="btn main" href="/counselors/">For Treatment Centers</a></div>
 </div></section>
 """
 
@@ -337,8 +351,8 @@ if __name__ == "__main__":
          "Dave's Story, an animated series about addiction and recovery.", dave_body())
     page("index.html", "/", "Sober Elf Studio · Clean For Today",
          "Clean For Today: a pocket booklet of 28 one-page reflections for people in inpatient treatment, from Sober Elf Studio.", HOME)
-    page("counselors/index.html", "/counselors/", "For Counselors · Sober Elf Studio",
-         "Read the Clean For Today proof, mark it up, and tell us if it's worth trying with a few patients.", COUNSELORS)
+    page("counselors/index.html", "/counselors/", "For Treatment Centers · Sober Elf Studio",
+         "Clean For Today: a peer support booklet for your patients' first 28 days. The Before You Walk Out section is physician reviewed.", COUNSELORS)
     page("booklet/index.html", "/booklet/", "Free PDF · Clean For Today",
          "Download Clean For Today: Your First 28 Days, free for your own use.", BOOKLET)
     page("studio/index.html", "/studio/", "Studio · Sober Elf Studio",
