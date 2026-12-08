@@ -126,7 +126,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <div class="grid">
 <div class="card"><div class="body"><h3>Peer support on paper</h3><p>28 one-page reflections, about two minutes each. No phone or screen needed. Written by someone who has been through inpatient treatment six times, and walked out of three.</p></div></div>
 <div class="card"><div class="body"><h3>Before You Walk Out</h3><p>For the patient with the bag half packed. Physician reviewed. It covers lower tolerance, fentanyl, naloxone, Never Use Alone, and your readmission number.</p></div></div>
-<div class="card"><div class="body"><h3>Heard, not just read</h3><p>Every day has a QR code that opens a recording of that day, read aloud by someone who has been in treatment for addiction. Ten readers so far. Their names stay private.</p></div></div>
+<div class="card"><div class="body"><h3>Heard, not just read</h3><p>Every day has a QR code that opens a recording of that day, read aloud by someone who has been in treatment for addiction. Their names stay private.</p></div></div>
 </div>
 </div></section>
 
