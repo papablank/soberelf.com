@@ -20,17 +20,17 @@ PLAYLIST = ""   # paste the "Clean For Today — Days 1–28" playlist link here
 # (title, YouTube video ID). The recording comes from audio/dayNN.mp3. A video ID adds a plain
 # "Watch Day N on YouTube" link (no embed: nothing loads from YouTube unless the visitor taps it).
 VIDEOS = [
-    ("Gloves Down", ""),
-    ("Forever Is Too Heavy", ""),
-    ("The Chair", ""),
-    ("The Heaviest Phone", ""),
-    ("Clean Isn't Numb", ""),
-    ("Small Things", ""),
-    ("Still Here", ""),
-    ("Wreckage", ""),
-    ("Hope", ""),
-    ("Letting Go", ""),
-    ("Just One", ""),
+    ("Gloves Down", "50T1cMT4Slg"),
+    ("Forever Is Too Heavy", "dRjMNt2xuGM"),
+    ("The Chair", "0qaEQXjqEOk"),
+    ("The Heaviest Phone", "L32ePaFK5FM"),
+    ("Clean Isn't Numb", "0_kRUkbFuno"),
+    ("Small Things", "NMW1j61EauQ"),
+    ("Still Here", "F_atkl7998M"),
+    ("Wreckage", "9Hkk0b90Bt4"),
+    ("Hope", "l5wRfCxRW9Y"),
+    ("Letting Go", "__wftSWBT6Y"),
+    ("Just One", "8Qj5PhXlB-Y"),
     ("It Passes", ""),
     ("Open Mind", ""),
     ("Willing", ""),
@@ -186,7 +186,7 @@ def day_page(n, title):
         player = (f'<audio controls preload="none" src="/audio/{mp3}"></audio>\n'
                   '<p class="why">Every day is spoken by someone who has been in treatment for addiction. '
                   'Their names stay private.</p>\n' + ytl)
-        credit = '<p class="credit">Music by Aaron Scharmer.</p>\n'
+        credit = ''
     else:
         player = '<p class="why">The recording for this day is coming soon. The reading is below.</p>\n'
         credit = ''

@@ -73,7 +73,7 @@ HOME = """<section class="hero"><div class="wrap">
 <p class="lead">28 short readings for your first days clean. Each one is spoken by a person who has been in treatment for addiction. We keep their names private. You can still hear them.</p>
 <div class="listen">
 <p class="t">Day 1: Gloves Down</p>
-<p class="s">About a minute. Music by Aaron Scharmer.</p>
+<p class="s">About a minute.</p>
 <audio controls preload="none" src="/audio/day01.mp3"></audio>
 </div>
 <div class="btns"><a class="btn main" href="/day/1/">Start at Day 1</a><a class="btn alt" href="/day/">See all 28 days</a></div>
@@ -100,6 +100,7 @@ HOME = """<section class="hero"><div class="wrap">
 <section><div class="wrap">
 <p class="label">Counselors, nurses and staff</p>
 <p class="lead">Read it before your patients do, and tell us what to change. If the answer is no, or not yet, I still want your notes.</p>
+<p><strong>The <em>Before You Walk Out</em> section is physician reviewed.</strong></p>
 <div class="btns"><a class="btn alt" href="/counselors/">For Treatment Centers</a></div>
 </div></section>
 
@@ -137,8 +138,9 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 
 <section><div class="wrap">
 <p class="label">Look inside</p>
-<h2>Three days from the booklet</h2>
+<h2>Four pages from the booklet</h2>
 <div class="grid">
+<figure class="card page" style="margin:0"><img src="/img/look/walkout.jpg" alt="Booklet page, Before You Walk Out" loading="lazy"><figcaption class="body"><p><em>Before You Walk Out</em>: physician reviewed. For the patient with the bag half packed.</p></figcaption></figure>
 <figure class="card page" style="margin:0"><img src="/img/look/day1.jpg" alt="Booklet page, Day 1: Gloves Down" loading="lazy"><figcaption class="body"><p>Day 1: where every stay starts.</p></figcaption></figure>
 <figure class="card page" style="margin:0"><img src="/img/look/day4.jpg" alt="Booklet page, Day 4: The Longest Hallway" loading="lazy"><figcaption class="body"><p>Day 4: sends the reader to the nurses' station.</p></figcaption></figure>
 <figure class="card page" style="margin:0"><img src="/img/look/day24.jpg" alt="Booklet page, Day 24: The Plan" loading="lazy"><figcaption class="body"><p>Day 24: the reader writes a plan for the first days after discharge and goes over it with their counselor.</p></figcaption></figure>
