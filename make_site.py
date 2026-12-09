@@ -333,7 +333,7 @@ def dave_body():
 <p class="label">Episodes</p>
 <div class="grid">{cards}</div>
 <p class="muted" style="margin-top:22px">Original music by Aaron Scharmer.</p>
-<div class="btns"><a class="btn alt" href="https://youtube.com/@SoberElf?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+<div class="btns"><a class="btn alt" style="display:inline-flex;align-items:center;gap:8px" href="https://youtube.com/@SoberElf?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yt" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>Subscribe on YouTube</a></div>
 </div></section>
 
 <dialog id="player" style="width:min(860px,94vw);padding:0;border:1px solid var(--oak);background:var(--deep)">

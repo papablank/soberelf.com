@@ -141,6 +141,7 @@ DAY_CSS = """<style>
 .cft .meta{display:flex;justify-content:space-between;font-style:italic;color:var(--soft);font-size:1.05rem}
 .cft .meta a{color:var(--soft);text-decoration:none}
 .cft audio{width:100%;margin-top:22px}
+.ytlink{display:inline-flex;align-items:center;gap:8px}.yt{flex:none}
 .cft .why{color:var(--soft);font-size:.98rem;margin:10px 0 0}
 .cft .reading p{font-size:1.28rem;line-height:1.72;max-width:660px;margin:0 0 1.1em}
 .cft .reading em{font-style:italic}
@@ -176,12 +177,14 @@ def masthead(n, title):
             f'<div class="prog" aria-hidden="true"><i style="width:{pct}%"></i></div>\n'
             f'<p class="meta"><span>day {n} of 28</span><a href="/day/">Clean For Today</a></p>\n')
 
+YT_ICON = '<svg class="yt" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>'
+
 def day_page(n, title):
     text = "\n".join(f"<p>{para(p)}</p>" for p in SCRIPTS[n - 1])
     mp3 = audio_file(n)
     if mp3:
         yt = VIDEOS[n - 1][1].strip()
-        ytl = (f'<p class="why"><a href="https://www.youtube.com/watch?v={html.escape(yt)}">Watch Day {n} on YouTube</a></p>\n'
+        ytl = (f'<p class="why"><a class="ytlink" href="https://www.youtube.com/watch?v={html.escape(yt)}">'+YT_ICON+f'Watch Day {n} on YouTube</a></p>\n'
                if yt else '')
         player = (f'<audio controls preload="none" src="/audio/{mp3}"></audio>\n'
                   '<p class="why">Every day is spoken by someone who has been in treatment for addiction. '
