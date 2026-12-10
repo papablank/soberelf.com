@@ -338,7 +338,7 @@ def dave_body():
 
 <dialog id="player" style="width:min(860px,94vw);padding:0;border:1px solid var(--oak);background:var(--deep)">
 <form method="dialog" style="display:flex;justify-content:flex-end"><button class="btn alt" style="min-height:44px;border:0">Close</button></form>
-<div style="position:relative;padding-top:56.25%"><iframe id="frame" title="Dave's Story episode" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
+<div style="position:relative;padding-top:56.25%"><iframe id="frame" title="Dave's Story episode" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 </dialog>
 <script>
 const d=document.getElementById('player'),f=document.getElementById('frame');
