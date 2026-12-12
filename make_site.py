@@ -100,7 +100,7 @@ HOME = """<section class="hero"><div class="wrap">
 <section><div class="wrap">
 <p class="label">Counselors, nurses and staff</p>
 <p class="lead">Read it before your patients do, and tell us what to change. If the answer is no, or not yet, I still want your notes.</p>
-<p><strong>The <em>Before You Walk Out</em> section is physician reviewed.</strong></p>
+<p>The <strong><em>Before You Walk Out</em></strong> section is physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT).</p>
 <div class="btns"><a class="btn alt" href="/counselors/">For Treatment Centers</a></div>
 </div></section>
 
@@ -118,7 +118,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <p class="label">For treatment centers</p>
 <h1>Help them stay. Keep them alive if they don't.</h1>
 <p class="lead"><em>Clean For Today</em> is a peer support booklet for your patients' first 28 days: one short reflection a day, written and read by people who have been through treatment for addiction. Our mission is to keep patients from leaving before they finish the program, and to keep them alive if they don't.</p>
-<p class="lead"><strong>The <em>Before You Walk Out</em> section is physician reviewed.</strong></p>
+<p class="lead">The <strong><em>Before You Walk Out</em></strong> section is physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT).</p>
 <div class="btns"><a class="btn main" href="#request">Request a proof</a><a class="btn alt" href="/counselors/CFT_Program_Director_OnePager.pdf" download>Download the one-pager</a></div>
 </div></section>
 
@@ -126,7 +126,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <p class="label">What it is</p>
 <div class="grid">
 <div class="card"><div class="body"><h3>Peer support on paper</h3><p>28 one-page reflections, about two minutes each. No phone or screen needed. Written by someone who has been through inpatient treatment six times, and walked out of three.</p></div></div>
-<div class="card"><div class="body"><h3>Before You Walk Out</h3><p>For the patient with the bag half packed. Physician reviewed. It covers lower tolerance, fentanyl, naloxone, Never Use Alone, and your readmission number.</p></div></div>
+<div class="card"><div class="body"><h3>Before You Walk Out</h3><p>For the patient with the bag half packed. Physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT). It covers lower tolerance, fentanyl, naloxone, Never Use Alone, and your readmission number.</p></div></div>
 <div class="card"><div class="body"><h3>Heard, not just read</h3><p>Every day has a QR code that opens a recording of that day, read aloud by someone who has been in treatment for addiction. Their names stay private.</p></div></div>
 </div>
 </div></section>
@@ -140,7 +140,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <p class="label">Look inside</p>
 <h2>Four pages from the booklet</h2>
 <div class="grid">
-<figure class="card page" style="margin:0"><img src="/img/look/walkout.jpg" alt="Booklet page, Before You Walk Out" loading="lazy"><figcaption class="body"><p><em>Before You Walk Out</em>: physician reviewed. For the patient with the bag half packed.</p></figcaption></figure>
+<figure class="card page" style="margin:0"><img src="/img/look/walkout.jpg" alt="Booklet page, Before You Walk Out" loading="lazy"><figcaption class="body"><p><em>Before You Walk Out</em>: physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT). For the patient with the bag half packed.</p></figcaption></figure>
 <figure class="card page" style="margin:0"><img src="/img/look/day1.jpg" alt="Booklet page, Day 1: Gloves Down" loading="lazy"><figcaption class="body"><p>Day 1: where every stay starts.</p></figcaption></figure>
 <figure class="card page" style="margin:0"><img src="/img/look/day4.jpg" alt="Booklet page, Day 4: The Longest Hallway" loading="lazy"><figcaption class="body"><p>Day 4: sends the reader to the nurses' station.</p></figcaption></figure>
 <figure class="card page" style="margin:0"><img src="/img/look/day24.jpg" alt="Booklet page, Day 24: The Plan" loading="lazy"><figcaption class="body"><p>Day 24: the reader writes a plan for the first days after discharge and goes over it with their counselor.</p></figcaption></figure>
@@ -151,7 +151,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 <p class="label">How it works on the unit</p>
 <p>One page a day, about two minutes to read, no phone needed. The days can stand alone, so a reader can start anywhere, skip ahead, or take the rest home.</p>
 <p class="label" style="margin-top:28px">Where it stands</p>
-<p>The Before You Walk Out section is physician reviewed. The rest of the booklet comes to your counselors first, because they know the unit.</p>
+<p>The <em>Before You Walk Out</em> section is physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT). The rest of the booklet comes to your counselors first, because they know the unit.</p>
 <p class="quote">"I'll make every change you ask for. If you'd cut a page, it's cut."</p>
 </div></section>
 
@@ -354,7 +354,7 @@ if __name__ == "__main__":
     page("index.html", "/", "Sober Elf Studio · Clean For Today",
          "Clean For Today: a pocket booklet of 28 one-page reflections for people in inpatient treatment, from Sober Elf Studio.", HOME)
     page("counselors/index.html", "/counselors/", "For Treatment Centers · Sober Elf Studio",
-         "Clean For Today: a peer support booklet for your patients' first 28 days. The Before You Walk Out section is physician reviewed.", COUNSELORS)
+         "Clean For Today: a peer support booklet for your patients' first 28 days. The Before You Walk Out section is physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT).", COUNSELORS)
     page("booklet/index.html", "/booklet/", "Free PDF · Clean For Today",
          "Download Clean For Today: Your First 28 Days, free for your own use.", BOOKLET)
     page("studio/index.html", "/studio/", "Studio · Sober Elf Studio",
