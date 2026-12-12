@@ -2,6 +2,7 @@
 @font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(/assets/fonts/eb-garamond-latin-600-italic.woff2) format("woff2");font-weight:600;font-style:italic;font-display:swap}
 @font-face{font-family:"IM Fell English";src:url(/assets/fonts/im-fell-english-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 
 :root{--deep:#291015;--burgundy:#461b24;--leather:#35141b;--oak:#8a6545;--cream:#eadcc4;--muted:#bca991;--gold:#c9a45c}
