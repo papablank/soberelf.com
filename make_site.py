@@ -69,7 +69,7 @@ def page(path, current, title, desc, body):
 
 HOME = """<section class="hero"><div class="wrap">
 <p class="label">Clean For Today: Your First 28 Days</p>
-<h1>Every day is read by someone in recovery.</h1>
+<h1>Every day is read by someone who has been in treatment for addiction.</h1>
 <p class="lead">28 short readings for your first days clean. Each one is spoken by a person who has been in treatment for addiction. We keep their names private. You can still hear them.</p>
 <div class="listen">
 <p class="t">Day 1: Gloves Down</p>
