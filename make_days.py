@@ -22,7 +22,7 @@ PLAYLIST = ""   # paste the "Clean For Today — Days 1–28" playlist link here
 VIDEOS = [
     ("Gloves Down", "50T1cMT4Slg"),
     ("Forever Is Too Heavy", "dRjMNt2xuGM"),
-    ("The Chair", "0qaEQXjqEOk"),
+    ("The Chair", "lFYLUyLoljw"),
     ("The Heaviest Phone", "L32ePaFK5FM"),
     ("Clean Isn't Numb", "0_kRUkbFuno"),
     ("Small Things", "NMW1j61EauQ"),
