@@ -99,8 +99,8 @@ HOME = """<section class="hero"><div class="wrap">
 
 <section><div class="wrap">
 <p class="label">Counselors, nurses and staff</p>
-<p class="lead">Read it before your patients do, and tell us what to change. If the answer is no, or not yet, I still want your notes.</p>
-<p class="lead">The <strong><em>Before You Walk Out</em></strong> section is physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT).</p>
+<p>Read it before your patients do, and tell us what to change. If the answer is no, or not yet, I still want your notes.</p>
+<p>The <strong><em>Before You Walk Out</em></strong> section is physician reviewed and approved by a Wisconsin substance abuse counselor (SAC-IT).</p>
 <div class="btns"><a class="btn alt" href="/counselors/">For Treatment Centers</a></div>
 </div></section>
 
@@ -157,7 +157,7 @@ COUNSELORS = f"""<section class="hero"><div class="wrap">
 
 <section><div class="wrap">
 <p class="label">How a pilot works</p>
-<p class="lead">"Nothing happens without your OK, and you can stop it at any step."</p>
+<p class="quote">"Nothing happens without your OK, and you can stop it at any step."</p>
 <ol class="steps">
 <li>"Your counselors review the proof, on whatever timeline works for them."</li>
 <li>"I make the changes and bring back a clean copy."</li>
@@ -202,7 +202,7 @@ BOOKLET = """<section class="hero"><div class="wrap">
 <h1>The whole booklet, free to download.</h1>
 <p class="lead">Clean For Today: Your First 28 Days. All 28 pages, free for anyone in recovery who wants a copy for themselves.</p>
 <div class="btns"><a class="btn main" href="/booklet/CFT_Booklet_28_Days_r29.pdf" download>Download the free PDF</a></div>
-<p class="note" style="margin-top:12px">PDF, about 12 MB</p>
+<p class="note" style="margin-top:12px">PDF, about 9 MB</p>
 </div></section>
 
 <section><div class="wrap">
@@ -231,18 +231,18 @@ STUDIO = f"""<section class="hero"><div class="wrap">
 
 <section><div class="wrap">
 <p class="label">Dave's Story</p>
-<p class="lead">An animated series about addiction and recovery, with an original score by Aaron Scharmer. Six episodes are out.</p>
+<p>An animated series about addiction and recovery, with an original score by Aaron Scharmer. Six episodes are out.</p>
 <div class="btns"><a class="btn alt" href="/dave/">Watch the episodes</a></div>
 </div></section>
 
 <section><div class="wrap">
 <p class="label">Coming 2027</p>
-<p class="lead">A one-hour documentary on addiction and the brain, weaving its biology with the spiritual healing of 12-step recovery.</p>
+<p>A one-hour documentary on addiction and the brain, weaving its biology with the spiritual healing of 12-step recovery.</p>
 </div></section>
 
 <section><div class="wrap">
 <p class="label">What we make</p>
-<p class="lead">Video editing (Adobe Premiere Pro), motion graphics, character animation, websites, logos and graphics.</p>
+<p>Video editing (Adobe Premiere Pro), motion graphics, character animation, websites, logos and graphics.</p>
 </div></section>
 
 <section><div class="wrap">
