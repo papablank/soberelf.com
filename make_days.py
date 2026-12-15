@@ -209,7 +209,7 @@ def index_page():
         items.append(f'<li><a href="/day/{n}/"><span class="n">DAY {n}</span><span class="t">{html.escape(title)}</span>{soon}</a></li>')
     body = ('<section><div class="wrap">\n<span class="tag">YOUR FIRST 28 DAYS</span>\n<h1>Clean For Today</h1>\n'
             '<div class="prog" aria-hidden="true"><i style="width:100%"></i></div>\n'
-            '<p class="lead" style="margin-top:18px">Every day is spoken by someone who has been in treatment for addiction. Their names stay private. One day at a time, in any order.</p>\n'
+            '<p class="lead" style="margin-top:18px">One short page for each of your first 28 days clean. Each one is read out loud by someone who has been in treatment for addiction. Listen here, or print the free booklet and keep it in your pocket. Nobody here is going to lecture you. We&#8217;re just glad you&#8217;re here.</p>\n'
             '<div class="btns"><a class="btn main" href="/day/1/">Start at Day 1</a><a class="btn alt" href="/booklet/">Get the free PDF</a></div>\n'
             '</div></section>\n<section style="padding-top:8px"><div class="wrap">\n<ol class="days">\n' + "\n".join(items) + '\n</ol>\n</div></section>\n')
     return page("Clean For Today · All 28 days", "All 28 days of Clean For Today, each read by someone who has been in treatment for addiction.", body)
