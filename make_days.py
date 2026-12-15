@@ -38,7 +38,7 @@ VIDEOS = [
     ("The Tape", "TNCuN3l_pGw"),
     ("Fear", "qjUUB7iP8aA"),
     ("The Coffee", "o6HArGNawNM"),
-    ("Alone", "YNWCS6hmGys"),
+    ("Alone", "O3MMH1QAlmQ"),
     ("Old Roads", "QRc9vUpJ1zE"),
     ("Progress", "f_y2RqlW8jo"),
     ("Shame", "EhXU6QHe9jo"),
