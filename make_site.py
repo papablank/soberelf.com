@@ -17,6 +17,9 @@ NAV = [("/day/", "Clean For Today"), ("/booklet/", "Free PDF"), ("/counselors/",
        ("/studio/", "Studio"), ("/about/", "About")]
 
 
+import hashlib as _h
+CSS_V=_h.md5(open(__import__("os").path.join(__import__("os").path.dirname(__file__),"assets/site.css"),"rb").read()).hexdigest()[:8]
+
 def head(title, desc):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -29,7 +32,7 @@ def head(title, desc):
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={CSS_V}">
 <title>{title}</title>
 </head>
 <body>
